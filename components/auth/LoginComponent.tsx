@@ -8,6 +8,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { Activity, useState } from "react";
+import Spinner from "../Spinner";
 
 
 export default function LoginComponent() {
@@ -45,9 +46,9 @@ export default function LoginComponent() {
     } else {
       router.replace("/dashboard");
     }
-  };
+  }; 
 
-  if (loading) return null;
+  if (loading) return <Spinner />;
 
   return (
     <div className="h-screen flex items-center justify-center px-4 py-8">

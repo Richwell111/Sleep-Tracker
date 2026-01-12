@@ -1,5 +1,6 @@
+import DashboardComponent from "@/components/dashboard/DashboardComponent";
 
 
 export default function DashboardPage() {
-  return <h1>Dashboard Page</h1>   ;
+  return <DashboardComponent />;
 }
