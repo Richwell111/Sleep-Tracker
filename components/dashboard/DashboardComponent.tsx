@@ -7,6 +7,7 @@ import Image from 'next/image';
 import { Activity} from "react";
 import AddSleepRecord from './AddSleepRecord';
 import { User } from 'lucide-react';
+import SleepHistory from './SleepHistory';
 
 export default function DashboardComponent() {
     const { loading, session } = useUserSession();
@@ -57,7 +58,7 @@ export default function DashboardComponent() {
         {/* right - column */}
         <div className="space-y-8 lg:col-span-2">
           {/* sleep history table */}
-          {/* <SleepHistory userId={userId} /> */}
+           <SleepHistory userId={userId} /> 
         </div>
       </div>
     </div>
