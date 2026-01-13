@@ -1,6 +1,7 @@
 import { Calendar, Plus } from "lucide-react";
 import { useState } from "react";
 import { supabase } from "@/lib/supabase";
+import { toast } from "sonner";
 
 export const sleepQualityOptions = [
   { value: "excellent", label: "😊 Excellent", color: "text-green-500" },
@@ -48,6 +49,8 @@ export default function AddSleepRecord({ onCancel, userId }: AddSleepProps) {
       }
       setDuration(7);
       (e.target as HTMLFormElement).reset();
+      toast.success("Sleep record has been created");
+    
     } catch (error) {
       console.error("Error adding sleep record:", error);
     } finally {
